@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="site.title">ملف مهني | خبير إدارة البيانات والإكسيل</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-theme="dark">
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">PORTFOLIO<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#home" data-i18n="nav.home">الرئيسية</a></li>
+                <li><a href="#about" data-i18n="nav.about">نبذة</a></li>
+                <li><a href="#experience" data-i18n="nav.experience">الخبرة</a></li>
+                <li><a href="#projects" data-i18n="nav.projects">المشاريع</a></li>
+                <li><a href="#skills" data-i18n="nav.skills">المهارات</a></li>
+                <li><a href="#contact" data-i18n="nav.contact">التواصل</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="file:///C:/Users/hp/Desktop/All%20CV/cv%20fath%20alrhman%20aljaili.pdf"
+                    class="btn btn-secondary" style="padding: 0.5rem 1.2rem; font-size: 0.9rem; border-radius: 8px;" id="cv-download" data-i18n="nav.cv">CV
+                    <i class="fas fa-download"></i></a>
+                <button id="theme-toggle" class="btn-icon" aria-label="Toggle Theme"><i class="fas fa-sun"></i></button>
+                <button id="lang-toggle" class="btn-icon" aria-label="Toggle Language" style="font-weight: 700; font-size: 0.95rem;">EN</button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text" data-aos="fade-up">
+                <h1 data-i18n="hero.name">Fath AL Rahman Aljaili<br>معلومات شخصية</h1>
+                <p class="headline" data-i18n="hero.headline">أخصائي إدارة بيانات | خبير إكسيل | محترف أساسيات إدارة
+                    المشاريع</p>
+                <p data-i18n="hero.description">أساعد المؤسسات في تنظيم، تحليل، وإدارة البيانات بكفاءة عالية، مع تقديم
+                    دعم استراتيجي للمشاريع من خلال التخطيط الدقيق والتقارير التحليلية.</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary" data-i18n="hero.btnWork">مشاهدة أعمالي <i class="fas fa-arrow-left"></i></a>
+                    <a href="#contact" class="btn btn-secondary" data-i18n="hero.btnContact">تواصل معي</a>
+                </div>
+            </div>
+            <div class="hero-image" data-aos="zoom-in">
+                <div class="image-wrapper">
+                    <img src="assets/profile.jpg" alt="Profile">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 data-i18n="about.title">نبذة شخصية</h2>
+                <p data-i18n="about.subtitle">خريج تقنية معلومات ومحلل بيانات شغوف</p>
+            </div>
+            <div class="about-grid">
+                <div class="card" data-aos="fade-up">
+                    <p data-i18n="about.p1">متخصص في إدارة البيانات بخبرة واسعة في استخدام Microsoft Excel المتقدم لتحويل البيانات المعقدة
+                        إلى رؤى واضحة وقابلة للتنفيذ. أمتلك مهارات قوية في تنسيق المشاريع، التخطيط الاستراتيجي، وحل
+                        المشكلات بفعالية. أركز دائماً على الدقة، التنظيم، والعمل الجماعي لتحقيق أفضل النتائج.</p>
+                    <p style="margin-top: 1.2rem;" data-i18n="about.p2">خريج تقنية معلومات من جامعة كرري مع أساس متين في تطوير الويب، الدعم الفني، تحليل البيانات، والأمن السيبراني. شغوف بالذكاء الاصطناعي، التسويق الرقمي، وبناء الحلول التقنية القابلة للتوسع. حاصل على العديد من الشهادات المعترف بها دولياً في مختلف المجالات، ومبادر لتنفيذ المشاريع الأكاديمية والمستقلة بدقة واحترافية.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership Section -->
+    <section id="leadership" class="bg-alt">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 data-i18n="leadership.title">القيادة والإنجازات</h2>
+                <p data-i18n="leadership.text">تحليل بيانات التسويق وتطوير الرؤى الاستراتيجية - الدعم الفني لتقنية المعلومات وتحسين تجربة المستخدم - النمو المهني في مجالات الذكاء الاصطناعي والتسويق الرقمي</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="bg-alt">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 data-i18n="experience.title">الخبرة المهنية</h2>
+                <p data-i18n="experience.subtitle">المسيرة الوظيفية والإنجازات</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-up">
+                    <h3 data-i18n="exp.item1.company">جامعة كرري – السودان</h3>
+                    <p class="timeline-meta" data-i18n="exp.item1.date">2020 - 2025</p>
+                    <p data-i18n="exp.item1.desc">مشروع التخرج - تطوير الويب: تصميم وتطوير موقع ويب متكامل (Full‑Stack) باستخدام HTML, CSS, JavaScript, وPHP. ربط الواجهة الأمامية بقاعدة بيانات محلية باستخدام XAMPP وMySQL. نشر واختبار نماذج المستخدم وصفحات المحتوى الديناميكية. استخدام Git وGitHub للتحكم في النسخ والتعاون البرمجي.</p>
+                </div>
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                    <h3 data-i18n="exp.item2.company">المشاريع المستقلة</h3>
+                    <p class="timeline-meta" data-i18n="exp.item2.date">مشاريع شخصية</p>
+                    <p data-i18n="exp.item2.desc">بناء العديد من صفحات الهبوط والمواقع النموذجية للتعلم والتجربة. ممارسة التصميم المتجاوب ومبادئ تجربة المستخدم (UI/UX) الأساسية لضمان تصفح مريح عبر جميع الأجهزة.</p>
+                </div>
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                    <h3 data-i18n="exp.item3.company">منسق تقارير ومشاريع</h3>
+                    <p class="timeline-meta" data-i18n="exp.item3.date">مؤسسة التطوير الإداري | 2020 - 2022</p>
+                    <p data-i18n="exp.item3.desc">تخطيط الجداول الزمنية للمشاريع، وإعداد تقارير سير العمل الدورية، وتنسيق المهام بين الفرق المختلفة لضمان تسليم المشاريع بكفاءة وفي الوقت المحدد.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 data-i18n="education.title">التعليم الأكاديمي</h2>
+                <p data-i18n="education.subtitle">المؤهلات العلمية</p>
+            </div>
+            <div class="card" data-aos="fade-up">
+                <h3 data-i18n="edu.item1.title">جامعة كرري – السودان</h3>
+                <p class="timeline-meta" data-i18n="edu.item1.degree">بكالوريوس تقنية المعلومات (2020 – 2025)</p>
+                <p data-i18n="edu.item1.desc">التركيز الأكاديمي على تطوير تطبيقات الويب، تحليل وهيكلة البيانات، ومبادئ الأمن السيبراني وشبكات الحاسوب.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="bg-alt">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 data-i18n="certificates.title">الشهادات المهنية</h2>
+                <p data-i18n="certificates.subtitle">الاعتمادات الدولية والتدريب</p>
+            </div>
+            <div class="projects-grid">
+                <div class="card" data-aos="zoom-in">
+                    <i class="fas fa-certificate" style="color: #ffd700; font-size: 2rem; margin-bottom: 1rem;"></i>
+                    <h3 data-i18n="cert.item1.title">Google IT Support – Coursera</h3>
+                    <p data-i18n="cert.item1.desc">أساسيات الدعم الفني وتقنية المعلومات الشاملة.</p>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-delay="100">
+                    <i class="fas fa-certificate" style="color: #ffd700; font-size: 2rem; margin-bottom: 1rem;"></i>
+                    <h3 data-i18n="cert.item2.title">Customer Service – King Faisal University via Coursera</h3>
+                    <p data-i18n="cert.item2.desc">مهارات خدمة العملاء المتميزة والاتصال الفعال.</p>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-delay="200">
+                    <i class="fas fa-certificate" style="color: #ffd700; font-size: 2rem; margin-bottom: 1rem;"></i>
+                    <h3 data-i18n="cert.item3.title">Introduction to Social Media Marketing – Coursera</h3>
+                    <p data-i18n="cert.item3.desc">أساسيات التسويق الرقمي وبناء الحملات عبر شبكات التواصل الاجتماعي.</p>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-delay="300">
+                    <i class="fas fa-certificate" style="color: #ffd700; font-size: 2rem; margin-bottom: 1rem;"></i>
+                    <h3 data-i18n="cert.item4.title">Work Smarter, Not Harder – University of California via Coursera</h3>
+                    <p data-i18n="cert.item4.desc">تقنيات الإنتاجية الشخصية وإدارة الوقت بكفاءة.</p>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-delay="400">
+                    <i class="fas fa-certificate" style="color: #ffd700; font-size: 2rem; margin-bottom: 1rem;"></i>
+                    <h3 data-i18n="cert.item5.title">Excel Basics for Data Analysis – IBM via Coursera</h3>
+                    <p data-i18n="cert.item5.desc">أساسيات استخدام Excel في معالجة وتحليل البيانات الكبيرة.</p>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-delay="500">
+                    <i class="fas fa-certificate" style="color: #ffd700; font-size: 2rem; margin-bottom: 1rem;"></i>
+                    <h3 data-i18n="cert.item6.title">HTML, CSS, and JavaScript – Johns Hopkins University via Coursera</h3>
+                    <p data-i18n="cert.item6.desc">أساسيات ومبادئ تطوير صفحات ومواقع الويب التفاعلية.</p>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-delay="600">
+                    <i class="fas fa-certificate" style="color: #ffd700; font-size: 2rem; margin-bottom: 1rem;"></i>
+                    <h3 data-i18n="cert.item7.title">AI for Everyone – Coursera</h3>
+                    <p data-i18n="cert.item7.desc">مفاهيم الذكاء الاصطناعي الأساسية وتأثيرها على الأعمال والمستقبل.</p>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-delay="700">
+                    <i class="fas fa-certificate" style="color: #ffd700; font-size: 2rem; margin-bottom: 1rem;"></i>
+                    <h3 data-i18n="cert.item8.title">Introduction to Cybersecurity – Cisco Networking Academy</h3>
+                    <p data-i18n="cert.item8.desc">مبادئ الأمن السيبراني وحماية المعلومات والبيانات من المخاطر الرقمية.</p>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-delay="100">
+                    <i class="fas fa-certificate" style="color: #ffd700; font-size: 2rem; margin-bottom: 1rem;"></i>
+                    <h3 data-i18n="cert.item9.title">IBM Data Analysis</h3>
+                    <p data-i18n="cert.item9.desc">مهارات تحليل البيانات وهيكلتها المتقدمة باستخدام Excel.</p>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-delay="200">
+                    <i class="fas fa-certificate" style="color: #ffd700; font-size: 2rem; margin-bottom: 1rem;"></i>
+                    <h3 data-i18n="cert.item10.title">Project Management</h3>
+                    <p data-i18n="cert.item10.desc">أساسيات ومفاهيم إدارة المشاريع الاحترافية وتنسيق المهام.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 data-i18n="projects.title">المشاريع التقنية</h2>
+                <p data-i18n="projects.subtitle">أبرز الأعمال التي قمت بتنفيذها</p>
+            </div>
+            <div class="projects-grid">
+                <div class="card project-card" data-aos="fade-up">
+                    <div class="project-img">
+                        <img src="assets/kpi_dashboard.png" alt="KPI Dashboard">
+                    </div>
+                    <div class="project-content">
+                        <h3 data-i18n="proj.item1.title">نظام مراقبة الأداء (KPIs)</h3>
+                        <p data-i18n="proj.item1.desc">تطوير لوحة تحكم تفاعلية باستخدام Excel تتيح للإدارة تتبع الأداء اللحظي لجميع الأقسام.</p>
+                        <div class="hero-btns" style="margin-top: 1rem;">
+                            <a href="#" class="btn btn-secondary btn-sm" style="padding: 0.5rem 1rem;" data-i18n="proj.item1.btn">معاينة</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="card project-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-img">
+                        <div style="font-size: 3rem; color: var(--secondary);"><i
+                                class="fas fa-file-invoice-dollar"></i></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-i18n="proj.item2.title">أتمتة تقارير التكاليف</h3>
+                        <p data-i18n="proj.item2.desc">بناء نموذج مالي مؤتمت بالكامل لتقليل الوقت المستغرق في إعداد التقارير الشهرية بنسبة 70%.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="bg-alt">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 data-i18n="services.title">الخدمات المهنية</h2>
+                <p data-i18n="services.subtitle">ما يمكنني تقديمه لمشروعك القادم</p>
+            </div>
+            <div class="projects-grid">
+                <div class="card" data-aos="fade-up">
+                    <i class="fas fa-chart-pie"
+                        style="font-size: 2rem; color: var(--secondary); margin-bottom: 1.5rem;"></i>
+                    <h3 data-i18n="serv.item1.title">تطوير لوحات الإكسيل</h3>
+                    <p data-i18n="serv.item1.desc">بناء لوحات معلومات (Dashboards) احترافية تتيح تتبع مؤشرات الأداء بدقة وسهولة.</p>
+                </div>
+                <div class="card" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-database"
+                        style="font-size: 2rem; color: var(--secondary); margin-bottom: 1.5rem;"></i>
+                    <h3 data-i18n="serv.item2.title">إدارة وهيكلة البيانات</h3>
+                    <p data-i18n="serv.item2.desc">تنظيم البيانات الكبيرة، تنظيفها، وتحويلها إلى هياكل منظمة تدعم اتخاذ القرار.</p>
+                </div>
+                <div class="card" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-tasks"
+                        style="font-size: 2rem; color: var(--secondary); margin-bottom: 1.5rem;"></i>
+                    <h3 data-i18n="serv.item3.title">دعم إدارة المشاريع</h3>
+                    <p data-i18n="serv.item3.desc">تخطيط الجداول الزمنية، متابعة المهام، وإعداد التقارير الدورية لضمان نجاح المشاريع.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 data-i18n="testimonials.title">قالوا عني</h2>
+                <p data-i18n="testimonials.subtitle">آراء العملاء والزملاء في العمل</p>
+            </div>
+            <div class="projects-grid">
+                <div class="card" data-aos="zoom-in">
+                    <p style="font-style: italic; margin-bottom: 1.5rem;" data-i18n="test.item1.quote">"احترافية عالية ودقة متناهية في التعامل مع
+                        البيانات المعقدة. استطاع تحويل تقاريرنا اليدوية إلى نظام مؤتمت بالكامل."</p>
+                    <h4 style="color: var(--secondary);" data-i18n="test.item1.author">محمد أحمد</h4>
+                    <p style="font-size: 0.85rem; color: var(--text-muted);" data-i18n="test.item1.role">مدير مشاريع</p>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-delay="100">
+                    <p style="font-style: italic; margin-bottom: 1.5rem;" data-i18n="test.item2.quote">"خبير حقيقي في الإكسيل، لوحات التحكم التي
+                        صممها لنا غيرت طريقة فهمنا لأداء العمل اليومي."</p>
+                    <h4 style="color: var(--secondary);" data-i18n="test.item2.author">سارة علي</h4>
+                    <p style="font-size: 0.85rem; color: var(--text-muted);" data-i18n="test.item2.role">محللة أعمال</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="bg-alt">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 data-i18n="blog.title">المدونة والمعرفة</h2>
+                <p data-i18n="blog.subtitle">مقالات وأفكار في إدارة البيانات والإكسيل</p>
+            </div>
+            <div class="projects-grid">
+                <article class="card project-card" data-aos="fade-up">
+                    <div class="project-content">
+                        <h3 data-i18n="blog.item1.title">أهمية تنظيف البيانات في المشاريع</h3>
+                        <p data-i18n="blog.item1.desc">لماذا يعتبر تنظيف البيانات الخطوة الأهم قبل البدء في أي تحليل إحصائي أو عرض بياني...</p>
+                        <a href="#"
+                            style="color: var(--secondary); text-decoration: none; font-weight: 700; margin-top: 1rem; display: inline-block;" data-i18n="blog.readMore">اقرأ المزيد</a>
+                    </div>
+                </article>
+                <article class="card project-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-content">
+                        <h3 data-i18n="blog.item2.title">نصائح احترافية في الإكسيل المتقدم</h3>
+                        <p data-i18n="blog.item2.desc">تعرف على 5 دوال ستوفر عليك ساعات من العمل اليدوي المرهق في تجميع البيانات...</p>
+                        <a href="#"
+                            style="color: var(--secondary); text-decoration: none; font-weight: 700; margin-top: 1rem; display: inline-block;" data-i18n="blog.readMore">اقرأ المزيد</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="bg-alt">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 data-i18n="skills.title">المهارات</h2>
+                <p data-i18n="skills.subtitle">القدرات التقنية والسلوكية</p>
+            </div>
+            <div class="skills-grid">
+                <div class="card" data-aos="fade-right">
+                    <h3 data-i18n="skills.tech.title">المهارات التقنية</h3>
+                    <div class="skill-list" style="margin-top: 1.5rem;">
+                        <span class="skill-tag" data-i18n="skills.tech.item1">Advanced Excel (VBA, Power Query)</span>
+                        <span class="skill-tag" data-i18n="skills.tech.item2">Data Cleaning & Management</span>
+                        <span class="skill-tag" data-i18n="skills.tech.item3">Dashboards & Reporting</span>
+                        <span class="skill-tag" data-i18n="skills.tech.item4">Project Scheduling (Gantt Charts)</span>
+                        <span class="skill-tag" data-i18n="skills.tech.item5">Data Analysis Tools</span>
+                        <span class="skill-tag" data-i18n="skills.tech.item6">SQL Basics</span>
+                    </div>
+                </div>
+                <div class="card" data-aos="fade-left">
+                    <h3 data-i18n="skills.soft.title">المهارات السلوكية</h3>
+                    <div class="skill-list" style="margin-top: 1.5rem;">
+                        <span class="skill-tag" data-i18n="skills.soft.item1">حل المشكلات</span>
+                        <span class="skill-tag" data-i18n="skills.soft.item2">Operating Systems: Windows, Linux</span>
+                        <span class="skill-tag" data-i18n="skills.soft.item3">Programming: HTML, CSS, JavaScript, PHP</span>
+                        <span class="skill-tag" data-i18n="skills.soft.item4">Tools: Git, GitHub, XAMPP, Microsoft Office (Word, Excel, PowerPoint)</span>
+                        <span class="skill-tag" data-i18n="skills.soft.item5">Data Handling: Excel for reporting and analysis</span>
+                        <span class="skill-tag" data-i18n="skills.soft.item6">Cybersecurity: Basic awareness and principles (Cisco)</span>
+                        <span class="skill-tag" data-i18n="skills.soft.item7">Soft Skills: Problem-solving, Customer support & communication, Time management & attention to detail, Teamwork and continuous learning</span>
+                        <span class="skill-tag" data-i18n="skills.soft.item8">العمل الجماعي</span>
+                        <span class="skill-tag" data-i18n="skills.soft.item9">التفكير التحليلي</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats" style="padding: 60px 0;">
+        <div class="container"
+            style="display: flex; justify-content: space-around; text-align: center; flex-wrap: wrap; gap: 2rem;">
+            <div class="stat-item" data-aos="fade-up">
+                <span class="counter" data-target="5"
+                    style="font-size: 3.5rem; font-weight: 800; display: block; color: var(--secondary);">0</span>
+                <p style="font-weight: 600; color: var(--text-main);" data-i18n="stats.item1">سنوات خبرة</p>
+            </div>
+            <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                <span class="counter" data-target="50"
+                    style="font-size: 3.5rem; font-weight: 800; display: block; color: var(--secondary);">0</span>
+                <p style="font-weight: 600; color: var(--text-main);" data-i18n="stats.item2">مشروع مكتمل</p>
+            </div>
+            <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                <span class="counter" data-target="120"
+                    style="font-size: 3.5rem; font-weight: 800; display: block; color: var(--secondary);">0</span>
+                <p style="font-weight: 600; color: var(--text-main);" data-i18n="stats.item3">تقرير مبني</p>
+            </div>
+            <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                <span class="counter" data-target="10"
+                    style="font-size: 3.5rem; font-weight: 800; display: block; color: var(--secondary);">0</span>
+                <p style="font-weight: 600; color: var(--text-main);" data-i18n="stats.item4">شهادات دولية</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-alt">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 data-i18n="contact.title">تواصل معي</h2>
+                <p data-i18n="contact.subtitle">دعنا نناقش الفرص المتاحة وكيف يمكنني مساعدتك في مشروعك القادم</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info" data-aos="fade-right">
+                    <a href="mailto:Fatohi6671@gmail.com" class="contact-item" style="text-decoration: none; color: inherit; display: flex;">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4 data-i18n="contact.info.email.title">البريد الإلكتروني</h4>
+                            <p style="color: var(--text-muted); font-size: 0.95rem;">Fatohi6671@gmail.com</p>
+                        </div>
+                    </a>
+                    <a href="https://wa.me/249111171941" target="_blank" rel="noopener noreferrer" class="contact-item" style="text-decoration: none; color: inherit; display: flex;">
+                        <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                        <div>
+                            <h4 data-i18n="contact.info.whatsapp.title">واتساب / هاتف</h4>
+                            <p style="color: var(--text-muted); font-size: 0.95rem;">+249111171941</p>
+                        </div>
+                    </a>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4 data-i18n="contact.info.location.title">الموقع</h4>
+                            <p style="color: var(--text-muted); font-size: 0.95rem;" data-i18n="contact.info.location.desc">السودان - الخرطوم</p>
+                        </div>
+                    </div>
+                    <a href="https://linkedin.com/in/fathalrahman" target="_blank" rel="noopener noreferrer" class="contact-item" style="text-decoration: none; color: inherit; display: flex;">
+                        <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+                        <div>
+                            <h4 data-i18n="contact.info.linkedin.title">لينكد إن</h4>
+                            <p style="color: var(--text-muted); font-size: 0.95rem;">linkedin.com/in/fathalrahman</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="contact-form-container" data-aos="fade-left">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="form-name" class="form-control" placeholder="الاسم الكريم" data-i18n-placeholder="contact.form.name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="form-email" class="form-control" placeholder="البريد الإلكتروني" data-i18n-placeholder="contact.form.email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="form-msg" class="form-control" placeholder="رسالتك أو استفسارك..." data-i18n-placeholder="contact.form.msg" required></textarea>
+                        </div>
+                        <button type="submit" id="form-submit" class="btn btn-primary"
+                            style="width: 100%; justify-content: center; border-radius: 12px; padding: 1.2rem;" data-i18n="contact.form.submit">
+                            إرسال الرسالة <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p data-i18n="footer.text">© 2026 [فتح الرحمن]. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- المساعد الذكي (AI Chatbot) -->
+    <div id="ai-chatbot" class="chatbot-container">
+        <!-- رأس المحادثة -->
+        <div class="chatbot-header">
+            <div class="chatbot-avatar-status">
+                <div class="chatbot-avatar">
+                    <img src="assets/profile.jpg" alt="Fath Al Rahman">
+                    <span class="status-dot"></span>
+                </div>
+                <div class="chatbot-header-info">
+                    <h3 data-i18n="chat.header.title">مساعد فتح الرحمن الذكي</h3>
+                    <p data-i18n="chat.header.status">متصل الآن</p>
+                </div>
+            </div>
+            <button id="close-chatbot" class="chatbot-close-btn" aria-label="إغلاق المحادثة">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <!-- جسم المحادثة (الرسائل) -->
+        <div id="chatbot-messages" class="chatbot-body">
+            <!-- رسالة ترحيبية تلقائية -->
+            <div class="message bot-message">
+                <div class="message-content">
+                    <p data-i18n="chat.welcome.greeting">مرحباً بك! 👋 أنا المساعد الذكي لـ <strong>فتح الرحمن الجيلي</strong>.</p>
+                    <p data-i18n="chat.welcome.prompt">كيف يمكنني مساعدتك اليوم؟ يمكنك سؤالي عن مهاراتي، مشاريعي، خبراتي، أو طلب تحميل سيرتي الذاتية وطرق التواصل معي.</p>
+                </div>
+                <span class="message-time" data-i18n="chat.time.now">الآن</span>
+            </div>
+        </div>
+
+        <!-- أزرار الخيارات السريعة -->
+        <div class="chatbot-quick-replies">
+            <div class="quick-replies-scroll">
+                <button class="quick-reply-btn" data-reply="skills" data-i18n="chat.quick.skills">🛠️ ما هي مهاراتك؟</button>
+                <button class="quick-reply-btn" data-reply="projects" data-i18n="chat.quick.projects">📁 أبرز المشاريع</button>
+                <button class="quick-reply-btn" data-reply="certs" data-i18n="chat.quick.certs">🎓 الشهادات المهنية</button>
+                <button class="quick-reply-btn" data-reply="contact" data-i18n="chat.quick.contact">📞 كيف أتواصل معك؟</button>
+                <button class="quick-reply-btn" data-reply="cv" data-i18n="chat.quick.cv">📄 تحميل الـ CV</button>
+            </div>
+        </div>
+
+        <!-- صندوق إدخال الرسائل -->
+        <form id="chatbot-input-form" class="chatbot-footer">
+            <input type="text" id="chatbot-input" placeholder="اكتب سؤالك هنا..." data-i18n-placeholder="chat.footer.input" autocomplete="off" required>
+            <button type="submit" id="send-chatbot-btn" class="chatbot-send-btn" aria-label="إرسال">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </form>
+    </div>
+
+    <!-- زر تشغيل المحادثة العائم -->
+    <button id="chatbot-trigger" class="chatbot-trigger-btn" aria-label="تحدث مع المساعد الذكي">
+        <span class="trigger-badge">1</span>
+        <i class="fas fa-comments"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+    </script>
+</body>
+
+</html>
